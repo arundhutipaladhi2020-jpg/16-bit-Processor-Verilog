@@ -44,13 +44,13 @@ The processor supports the following instructions:
 ## Verification and Simulation
 
 The processor was simulated using **Icarus Verilog on EDA Playground**.
+### 
+
+![Simulationblock]([screenshots/simulation_output.png](https://github.com/arundhutipaladhi2020-jpg/16-bit-Processor-Verilog/blob/main/Screenshot%202026-12-01%20203851.png))
+
 ### Processor Simulation Output
 
-![Simulation Output](screenshots/simulation_output.png)
-
-### Simulation Waveform
-
-![Simulation Waveform](screenshots/waveform.png)
+![Simulation output]([screenshots/waveform.png](https://github.com/arundhutipaladhi2020-jpg/16-bit-Processor-Verilog/blob/main/Screenshot%202026-12-01%20204034.png))
 
 Functional verification covered:
 
