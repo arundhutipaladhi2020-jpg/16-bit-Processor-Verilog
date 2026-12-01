@@ -44,6 +44,13 @@ The processor supports the following instructions:
 ## Verification and Simulation
 
 The processor was simulated using **Icarus Verilog on EDA Playground**.
+### Processor Simulation Output
+
+![Simulation Output](screenshots/simulation_output.png)
+
+### Simulation Waveform
+
+![Simulation Waveform](screenshots/waveform.png)
 
 Functional verification covered:
 
